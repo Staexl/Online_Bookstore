@@ -1,0 +1,15 @@
+# Backups & Temporary Files
+*.backup
+*.tmp
+*.log
+*~
+
+# Environment & Private settings
+.env
+.env.local
+.env.*
+config/private.php
+
+# OS files
+.DS_Store
+Thumbs.db

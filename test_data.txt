@@ -1,0 +1,73 @@
+TEST DATA FOR BOOKSTORE
+=======================
+
+USERS (Password for all: password123)
+-------------------------------------
+1. Username: john_doe
+   Email: john@example.com
+   Name: John Doe
+   Phone: 555-0101
+   Address: 123 Maple St, Springfield
+
+2. Username: jane_read
+   Email: jane@example.com
+   Name: Jane Reader
+   Phone: 555-0102
+   Address: 456 Oak Ln, Booktown
+
+3. Username: biblio_bob
+   Email: bob@example.com
+   Name: Bob Smith
+   Phone: 555-0103
+   Address: 789 Pine Rd, Readington
+
+4. Username: admin_test
+   Email: admin@example.com
+   Role: Admin (Promote via admin interface if needed)
+
+BOOKS TO ADD (Use Admin Dashboard)
+----------------------------------
+1. Title: The Quantum Thief
+   ISBN: 978-0765329493
+   Authors: Hannu Rajaniemi
+   Publisher: Tor Books (ID: 1 usually)
+   Category: Science
+   Price: 15.99
+   Stock: 50
+   Year: 2010
+
+2. Title: Good Omens
+   ISBN: 978-0060853983
+   Authors: Neil Gaiman, Terry Pratchett (Select multiple!)
+   Publisher: HarperCollins
+   Category: Religion
+   Price: 12.50
+   Stock: 30
+   Year: 1990
+
+3. Title: Sapiens: A Brief History of Humankind
+   ISBN: 978-0062316097
+   Authors: Yuval Noah Harari
+   Publisher: HarperCollins
+   Category: History
+   Price: 22.00
+   Stock: 100
+   Year: 2011
+
+4. Title: The Art of War
+   ISBN: 978-1590302255
+   Authors: Sun Tzu
+   Publisher: Penguin
+   Category: History
+   Price: 8.99
+   Stock: 200
+   Year: -500
+
+5. Title: Cosmos
+   ISBN: 978-0345331359
+   Authors: Carl Sagan
+   Publisher: Random House
+   Category: Science
+   Price: 18.00
+   Stock: 40
+   Year: 1980
